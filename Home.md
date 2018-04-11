@@ -1,0 +1,1 @@
+This project shares examples of NSX-T scripts to automate the creation of Logical Network and Security.
